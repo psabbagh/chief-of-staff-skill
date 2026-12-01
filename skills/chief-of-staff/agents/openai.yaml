@@ -1,0 +1,6 @@
+interface:
+  display_name: "Chief of Staff"
+  short_description: "Split one big goal across background agents"
+  default_prompt: "Use $chief-of-staff: my goal is to launch a newsletter by Friday. Split it and show me the plan first."
+policy:
+  allow_implicit_invocation: false

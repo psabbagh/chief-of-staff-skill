@@ -1,0 +1,37 @@
+{
+  "name": "chief-of-staff",
+  "version": "1.0.0",
+  "description": "Give it one big goal and it sends a team of AI agents off in the background to work on it at the same time. Shows the split first, runs at most 5 agents at once, holds anything outward-facing for your yes, and keeps notes so a later session picks the goal up.",
+  "author": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "homepage": "https://github.com/psabbagh/chief-of-staff-skill",
+  "repository": "https://github.com/psabbagh/chief-of-staff-skill",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "delegation",
+    "planning",
+    "productivity"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Chief of Staff",
+    "shortDescription": "Split one big goal across background agents",
+    "longDescription": "Give it a goal. It splits it into parts, shows you what each agent will do and return, and on your go starts them all in the background at the same time (at most 5 at once by default). It stops before sending, posting, buying or deleting anything, and keeps each goal's notes on disk so you can pick it up later. Free, no API keys.",
+    "developerName": "psabbagh",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/psabbagh/chief-of-staff-skill",
+    "defaultPrompt": [
+      "My goal: launch a newsletter by Friday. Split it and show me the plan first.",
+      "Where does the offsite goal stand?"
+    ]
+  }
+}

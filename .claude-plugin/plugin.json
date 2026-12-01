@@ -1,0 +1,19 @@
+{
+  "name": "chief-of-staff",
+  "version": "1.0.0",
+  "description": "Give it one big goal and it sends a team of AI agents off in the background to work on it at the same time. Shows the split first, runs at most 5 agents at once, holds anything outward-facing for your yes, and keeps notes so a later session picks the goal up.",
+  "author": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "homepage": "https://github.com/psabbagh/chief-of-staff-skill",
+  "repository": "https://github.com/psabbagh/chief-of-staff-skill",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "subagents",
+    "delegation",
+    "planning",
+    "productivity"
+  ]
+}

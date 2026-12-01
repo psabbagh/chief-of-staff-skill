@@ -1,0 +1,23 @@
+{
+  "name": "chief-of-staff-skill",
+  "owner": {
+    "name": "psabbagh",
+    "url": "https://github.com/psabbagh"
+  },
+  "metadata": {
+    "description": "Give it one big goal and it sends a team of AI agents off in the background to work on it at the same time. Shows the split first, runs at most 5 agents at once, holds anything outward-facing for your yes, and keeps notes so a later session picks the goal up."
+  },
+  "plugins": [
+    {
+      "name": "chief-of-staff",
+      "description": "Give it one big goal and it sends a team of AI agents off in the background to work on it at the same time. Shows the split first, runs at most 5 agents at once, holds anything outward-facing for your yes, and keeps notes so a later session picks the goal up.",
+      "author": {
+        "name": "psabbagh",
+        "url": "https://github.com/psabbagh"
+      },
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/psabbagh/chief-of-staff-skill"
+    }
+  ]
+}
